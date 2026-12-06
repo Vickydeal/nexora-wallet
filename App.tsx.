@@ -1,0 +1,109 @@
+
+import React from 'react';
+import {
+  SafeAreaView,
+  ScrollView,
+  StatusBar,
+  StyleSheet,
+  Text,
+  View
+} from 'react-native';
+
+export default function App() {
+  return (
+    <SafeAreaView style={styles.container}>
+      <StatusBar barStyle="light-content" />
+
+      <ScrollView contentContainerStyle={styles.content}>
+        <Text style={styles.logo}>NEXORA</Text>
+        <Text style={styles.subtitle}>
+          Your Digital Asset Platform
+        </Text>
+
+        <View style={styles.card}>
+          <Text style={styles.cardTitle}>Welcome to NEXORA</Text>
+          <Text style={styles.description}>
+            A secure-first digital asset application.
+          </Text>
+          <Text style={styles.status}>
+            Development in progress
+          </Text>
+        </View>
+
+        <Text style={styles.sectionTitle}>Your Wallet</Text>
+        <View style={styles.card}>
+          <Text style={styles.description}>
+            Wallet setup is not yet available.
+          </Text>
+          <Text style={styles.note}>
+            Do not enter real recovery phrases or private keys.
+          </Text>
+        </View>
+
+        <Text style={styles.footer}>
+          NEXORA • Version 0.1.0
+        </Text>
+      </ScrollView>
+    </SafeAreaView>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#101827'
+  },
+  content: {
+    padding: 24,
+    paddingTop: 50
+  },
+  logo: {
+    color: '#FFFFFF',
+    fontSize: 34,
+    fontWeight: 'bold',
+    letterSpacing: 3
+  },
+  subtitle: {
+    color: '#AAB6C8',
+    fontSize: 15,
+    marginTop: 8,
+    marginBottom: 32
+  },
+  card: {
+    backgroundColor: '#1D2A3D',
+    padding: 20,
+    borderRadius: 16,
+    marginBottom: 24
+  },
+  cardTitle: {
+    color: '#FFFFFF',
+    fontSize: 21,
+    fontWeight: 'bold'
+  },
+  description: {
+    color: '#C4CDDA',
+    fontSize: 15,
+    marginTop: 12
+  },
+  status: {
+    color: '#70D6A5',
+    fontSize: 14,
+    marginTop: 18
+  },
+  sectionTitle: {
+    color: '#FFFFFF',
+    fontSize: 20,
+    fontWeight: 'bold',
+    marginBottom: 14
+  },
+  note: {
+    color: '#F2C879',
+    fontSize: 13,
+    marginTop: 14
+  },
+  footer: {
+    color: '#8794A8',
+    textAlign: 'center',
+    marginTop: 24
+  }
+});
