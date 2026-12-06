@@ -1,0 +1,62 @@
+
+# NEXORA
+
+NEXORA is a security-first, Android-first digital asset wallet and financial application.
+
+## Project Vision
+
+Build a reliable, secure and user-friendly platform for managing digital assets, blockchain wallets, portfolios and financial activities.
+
+## Core Features
+
+- Multi-blockchain wallet support
+- Secure wallet creation and recovery
+- Watch-only wallet support
+- Cryptocurrency portfolio tracking
+- Live market information
+- Transaction history
+- Transaction risk protection
+- Exchange connectivity
+- Token and smart contract verification
+- QR code support
+- Tax reporting
+- Security Centre
+- Privacy controls
+- Biometric authentication
+- PIN and multi-factor authentication
+
+## Security Principles
+
+- Never expose private keys or recovery phrases.
+- Never transmit wallet recovery phrases to a server.
+- Protect sensitive information.
+- Use secure authentication and authorization.
+- Verify blockchain networks and transactions.
+- Maintain detailed security and audit records.
+- Test security-sensitive functionality before release.
+- Never claim that the application is completely hack-proof.
+
+## Development Rules
+
+- Use React Native, Expo and TypeScript.
+- Android-first development.
+- Use maintainable, modular architecture.
+- Write automated tests.
+- Review every pull request before merging.
+- Document completed and incomplete features honestly.
+- Keep real-money functionality disabled until security requirements are satisfied.
+
+## Platform
+
+Android first, with future cross-platform support.
+
+## Application Identifier
+
+com.nexora.wallet
+
+## Initial Development Status
+
+Repository initialization.
+
+No production-ready wallet, transaction signing, exchange, payment or custody functionality is claimed as implemented.
+
